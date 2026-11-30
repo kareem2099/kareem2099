@@ -92,6 +92,8 @@ Also: [DotCommand](https://github.com/kareem2099/dotcommand) (AI terminal histor
 I write about security, developer tooling, and architecture on [dev.to](https://dev.to/freerave) (4,000+ followers).
 
 <!-- BLOG-POST-LIST:START -->
+- [Seven sounds from sine waves, nine languages, and the screenshot that caught a bug](https://dev.to/freerave/seven-sounds-from-sine-waves-nine-languages-and-the-screenshot-that-caught-a-bug-2a97) 
+
 - [Fit any file under 10 MB: binary search, bitrate math and a PDF that grew](https://dev.to/freerave/fit-any-file-under-10-mb-binary-search-bitrate-math-and-a-pdf-that-grew-34b3) 
 
 - [Teaching a file converter to listen and to read](https://dev.to/freerave/teaching-a-file-converter-to-listen-and-to-read-2mb3) 
@@ -99,8 +101,6 @@ I write about security, developer tooling, and architecture on [dev.to](https://
 - [Shipping a Linux app five ways from one signed tag](https://dev.to/freerave/shipping-a-linux-app-five-ways-from-one-signed-tag-54kf) 
 
 - [DotShare 3.8.1: Charging for X posts like a card payment](https://dev.to/freerave/dotshare-381-charging-for-x-posts-like-a-card-payment-512p) 
-
-- [DotShare 3.8: X charges per post, so every post now has a receipt](https://medium.com/codex/dotshare-3-8-x-charges-per-post-so-every-post-now-has-a-receipt-5c505c3b86fd?source=rss-af64049c9005------2) 
 <!-- BLOG-POST-LIST:END -->
 
 ---
