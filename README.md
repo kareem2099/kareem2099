@@ -92,15 +92,15 @@ Also: [DotCommand](https://github.com/kareem2099/dotcommand) (AI terminal histor
 I write about security, developer tooling, and architecture on [dev.to](https://dev.to/freerave) (4,000+ followers).
 
 <!-- BLOG-POST-LIST:START -->
+- [Did AI just break post-quantum encryption? No. Here&#39;s what actually happened](https://dev.to/freerave/did-ai-just-break-post-quantum-encryption-no-heres-what-actually-happened-5gj4) 
+
+- [Thank you, 4,125 of you &lpar;and the scammers&rpar;: what&#39;s coming in December and January](https://dev.to/freerave/thank-you-4125-of-you-and-the-scammers-whats-coming-in-december-and-january-p0n) 
+
 - [Seven sounds from sine waves, nine languages, and the screenshot that caught a bug](https://dev.to/freerave/seven-sounds-from-sine-waves-nine-languages-and-the-screenshot-that-caught-a-bug-2a97) 
 
 - [Fit any file under 10 MB: binary search, bitrate math and a PDF that grew](https://dev.to/freerave/fit-any-file-under-10-mb-binary-search-bitrate-math-and-a-pdf-that-grew-34b3) 
 
 - [Teaching a file converter to listen and to read](https://dev.to/freerave/teaching-a-file-converter-to-listen-and-to-read-2mb3) 
-
-- [Shipping a Linux app five ways from one signed tag](https://dev.to/freerave/shipping-a-linux-app-five-ways-from-one-signed-tag-54kf) 
-
-- [DotShare 3.8.1: Charging for X posts like a card payment](https://dev.to/freerave/dotshare-381-charging-for-x-posts-like-a-card-payment-512p) 
 <!-- BLOG-POST-LIST:END -->
 
 ---
