@@ -92,6 +92,8 @@ Also: [DotCommand](https://github.com/kareem2099/dotcommand) (AI terminal histor
 I write about security, developer tooling, and architecture on [dev.to](https://dev.to/freerave) (4,000+ followers).
 
 <!-- BLOG-POST-LIST:START -->
+- [DotShare 3.8.3: safe retries, a saved footer, and three fixes that came from your comments](https://dev.to/freerave/dotshare-383-safe-retries-a-saved-footer-and-three-fixes-that-came-from-your-comments-4o3p) 
+
 - [Is your stack post-quantum ready? A hands-on checklist with real outputs](https://dev.to/freerave/is-your-stack-post-quantum-ready-a-hands-on-checklist-with-real-outputs-944) 
 
 - [Did AI just break post-quantum encryption? No. Here&#39;s what actually happened](https://dev.to/freerave/did-ai-just-break-post-quantum-encryption-no-heres-what-actually-happened-5gj4) 
@@ -99,8 +101,6 @@ I write about security, developer tooling, and architecture on [dev.to](https://
 - [Thank you, 4,125 of you &lpar;and the scammers&rpar;: what&#39;s coming in December and January](https://dev.to/freerave/thank-you-4125-of-you-and-the-scammers-whats-coming-in-december-and-january-p0n) 
 
 - [Seven sounds from sine waves, nine languages, and the screenshot that caught a bug](https://dev.to/freerave/seven-sounds-from-sine-waves-nine-languages-and-the-screenshot-that-caught-a-bug-2a97) 
-
-- [Fit any file under 10 MB: binary search, bitrate math and a PDF that grew](https://dev.to/freerave/fit-any-file-under-10-mb-binary-search-bitrate-math-and-a-pdf-that-grew-34b3) 
 <!-- BLOG-POST-LIST:END -->
 
 ---
