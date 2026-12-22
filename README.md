@@ -92,6 +92,8 @@ Also: [DotCommand](https://github.com/kareem2099/dotcommand) (AI terminal histor
 I write about security, developer tooling, and architecture on [dev.to](https://dev.to/freerave) (4,000+ followers).
 
 <!-- BLOG-POST-LIST:START -->
+- [I stopped reaching for my phone for 2FA codes: DotGhostBoard 2.2.0 for Linux](https://dev.to/freerave/i-stopped-reaching-for-my-phone-for-2fa-codes-dotghostboard-220-for-linux-5dan) 
+
 - [A clipboard manager that knows a password when it sees one: DotGhostBoard 2.1.5 and Android beta](https://dev.to/freerave/a-clipboard-manager-that-knows-a-password-when-it-sees-one-dotghostboard-215-and-android-beta-1l6k) 
 
 - [DotShare 3.8.3: safe retries, a saved footer, and three fixes that came from your comments](https://dev.to/freerave/dotshare-383-safe-retries-a-saved-footer-and-three-fixes-that-came-from-your-comments-4o3p) 
@@ -99,8 +101,6 @@ I write about security, developer tooling, and architecture on [dev.to](https://
 - [Is your stack post-quantum ready? A hands-on checklist with real outputs](https://dev.to/freerave/is-your-stack-post-quantum-ready-a-hands-on-checklist-with-real-outputs-944) 
 
 - [Did AI just break post-quantum encryption? No. Here&#39;s what actually happened](https://dev.to/freerave/did-ai-just-break-post-quantum-encryption-no-heres-what-actually-happened-5gj4) 
-
-- [Thank you, 4,125 of you &lpar;and the scammers&rpar;: what&#39;s coming in December and January](https://dev.to/freerave/thank-you-4125-of-you-and-the-scammers-whats-coming-in-december-and-january-p0n) 
 <!-- BLOG-POST-LIST:END -->
 
 ---
