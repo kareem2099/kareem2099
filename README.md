@@ -98,9 +98,9 @@ I write about security, developer tooling, and architecture on [dev.to](https://
 
 - [I deleted one key from my Android keyboard, and it got better](https://dev.to/freerave/i-deleted-one-key-from-my-android-keyboard-and-it-got-better-fe) 
 
-- [I stopped reaching for my phone for 2FA codes: DotGhostBoard 2.2.0 for Linux](https://dev.to/freerave/i-stopped-reaching-for-my-phone-for-2fa-codes-dotghostboard-220-for-linux-5dan) 
+- [I stopped reaching for my phone for 2FA codes: DotGhostBoard 2.2.0 for Linux](https://freerave.medium.com/i-stopped-reaching-for-my-phone-for-2fa-codes-dotghostboard-2-2-0-for-linux-852fe9205fe1?source=rss-af64049c9005------2) 
 
-- [A clipboard manager that knows a password when it sees one: DotGhostBoard 2.1.5 and Android beta](https://dev.to/freerave/a-clipboard-manager-that-knows-a-password-when-it-sees-one-dotghostboard-215-and-android-beta-1l6k) 
+- [I stopped reaching for my phone for 2FA codes: DotGhostBoard 2.2.0 for Linux](https://dev.to/freerave/i-stopped-reaching-for-my-phone-for-2fa-codes-dotghostboard-220-for-linux-5dan) 
 <!-- BLOG-POST-LIST:END -->
 
 ---
